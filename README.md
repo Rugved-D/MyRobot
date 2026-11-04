@@ -7,11 +7,13 @@ This repository contains resources, code examples, and CAD documents for control
 
 ## 📁 Repository Structure
 
-├── DynamixelSDK/\
-│\
-├── Robot CAD Files/\
-│\
-└── README.md\
+├── CAD/
+├── DynamixelSDK/
+├── Python/
+│   └── MyRobot.py
+├── pyproject.toml
+├── uv.lock
+└── README.md
 
 ---
 ## ⚙️ Dynamixel Control Library
@@ -44,7 +46,7 @@ Mac/linux:
 ```
 curl -LsSf https://astral.sh/uv/install.sh | sh
 ```
-
+Close and reopen your terminal after installing Git and uv.
 If you already have Git and uv installed procede to Step 2. 
 
 <br>
