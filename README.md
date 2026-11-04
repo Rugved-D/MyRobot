@@ -69,8 +69,7 @@ If you already have Git and uv installed procede to Step 2.
 ```
 cd <Insert folder path you wish to clone folder into>
 git clone https://github.com/PHTHBI/MyRobot.git
-cd MyRobot\DynamixelSDK\python
-pip install . 
+cd MyRobot
 uv sync
 ```
 
