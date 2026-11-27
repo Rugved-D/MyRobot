@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+Python/captures/
+.DS_Store
+Python_backup_2026-11-26/
+Python/read_keys_result.png
+*.mov
+*.mp4

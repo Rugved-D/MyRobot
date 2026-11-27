@@ -6,7 +6,9 @@ readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
     "dynamixel-sdk",
+    "easyocr>=1.7.2",
     "numpy>=2.5.3",
+    "opencv-python>=5.0.0.93",
 ]
 
 [tool.uv.sources]
